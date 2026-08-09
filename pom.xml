@@ -14,6 +14,12 @@
 				</excludes>
 			</resource>
 		</resources>
+		<properties>
+	 		<sonar.host.url>http://localhost:9000/</sonar.host.url>
+			<sonar.login>admin</sonar.login>
+			<sonar.password>Administrator@123</sonar.password> 
+		</properties>
+		
 		<plugins>
 			<plugin>
 				<artifactId>maven-compiler-plugin</artifactId>
