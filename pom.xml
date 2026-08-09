@@ -56,6 +56,12 @@
 			</plugin>
 		</plugins>
 	</build>
+	<properties>
+	 		<sonar.host.url>http://localhost:9000/</sonar.host.url>
+			<sonar.login>admin</sonar.login>
+			<sonar.password>Administrator@123</sonar.password> 
+		</properties>
+	
 	<dependencies>
 
 		<dependency>
@@ -63,14 +69,6 @@
 			<artifactId>postgresql</artifactId>
 			<version>42.3.7</version>
 		</dependency>
-
-
-		<properties>
-	 		<sonar.host.url>http://localhost:9000/</sonar.host.url>
-			<sonar.login>admin</sonar.login>
-			<sonar.password>Administrator@123</sonar.password> 
-		</properties>
-
 		<dependency>
 			<groupId>mysql</groupId>
 			<artifactId>mysql-connector-java</artifactId>
