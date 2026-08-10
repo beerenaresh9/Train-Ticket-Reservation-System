@@ -94,11 +94,11 @@
 	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_SnapShot//</url>
 	    </snapshotRepository>
 
-	<snapshotRepository>
+	<releaseRepository>
 	      <id>nexus</id>
 	      <name>Train_Ticket_Reservation_Release </name>
 	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_Release/</url>
-	    </snapshotRepository>
+	    </releaseRepository>
 	
 </distributionManagement>
 </project>
