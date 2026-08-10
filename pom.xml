@@ -87,7 +87,6 @@
 		</dependency>
 	</dependencies>
 <distributionManagement>
-	
 	  	    
 	    <snapshotRepository>
 	      <id>nexus</id>
@@ -95,4 +94,5 @@
 	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_SnapShot//</url>
 	    </snapshotRepository>
 
+</distributionManagement>
 </project>
