@@ -86,4 +86,13 @@
 			<version>3.1.0</version>
 		</dependency>
 	</dependencies>
+<distributionManagement>
+	
+	  	    
+	    <snapshotRepository>
+	      <id>nexus</id>
+	      <name>Train_Ticket_Reservation_SnapShot </name>
+	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_SnapShot//</url>
+	    </snapshotRepository>
+
 </project>
