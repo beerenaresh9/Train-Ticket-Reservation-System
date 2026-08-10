@@ -87,18 +87,20 @@
 		</dependency>
 	</dependencies>
 <distributionManagement>
-	  	    
-	    <snapshotRepository>
+
+	<repository>
+              <id>nexus</id>
+              <name>Train_Ticket_Reservation_Release</name>
+              <url>http://localhost:8081/repository/Train_Ticket_Reservation_Release/</url>
+            </repository>
+
+	<snapshotRepository>
 	      <id>nexus</id>
 	      <name>Train_Ticket_Reservation_SnapShot </name>
-	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_SnapShot//</url>
+	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_SnapShot/</url>
 	    </snapshotRepository>
 
-	<releaseRepository>
-	      <id>nexus</id>
-	      <name>Train_Ticket_Reservation_Release </name>
-	      <url>http://localhost:8081/repository/Train_Ticket_Reservation_Release/</url>
-	    </releaseRepository>
+	
 	
 </distributionManagement>
 </project>
